@@ -17,13 +17,17 @@ Ecossistema SaaS de delivery multi-tenant construído de ponta a ponta: front-en
 - [Painel SaaS](https://github.com/Gazua300/SaaS-Dashboard)
 
 ### FieldPulse
-Sistema de inspeções em campo com aplicativo mobile React Native/Expo e back-end Node.js. O app usa persistência local em SQLite, GPS e evidências em foto, com operações em fila. A API usa Fastify, Prisma e PostgreSQL, com refresh tokens JWT, isolamento de dados por organização, convites para membros e upload protegido de fotos. O código está no meu perfil internacional:
+Sistema de inspeções em campo com aplicativo mobile React Native/Expo e back-end Node.js. O app usa persistência local em SQLite, GPS e evidências em foto, com operações em fila. A API usa Fastify, Prisma e PostgreSQL, com refresh tokens JWT, isolamento de dados por organização, convites para membros e upload protegido de fotos. Código:
 
-- [Aplicativo mobile](https://github.com/GazuaDev8417/fieldpulse)
-- [API back-end](https://github.com/GazuaDev8417/fieldpulse-server)
+- [Aplicativo frontend](https://github.com/Gazua300/fieldpulse)
+- [API back-end](https://github.com/Gazua300/fieldpulse-server)
 
 ### Church App
-Projeto freelance full-stack: aplicativo mobile de gestão de igreja construído com React Native e TypeScript, com API Node.js/Express, MySQL, autenticação JWT e chat em tempo real com Socket.io.
+Projeto freelance full-stack de gestão eclesiástica: aplicação web responsiva em React e TypeScript, com API Node.js/Express, autenticação JWT e controle de acesso por perfis (BOSS, ADM e NORMAL) para membros, presença e histórico pastoral. Nasceu como app em React Native e pivotou para web responsiva para atender uma comunidade mista de iPhone e Android pelo navegador, sem custo de loja de aplicativos para o cliente.
+
+- [Demonstração ao vivo](https://church-app-ten-xi.vercel.app/) (dados fictícios, somente leitura)
+- [Front-end](https://github.com/Gazua300/church-app)
+- [API back-end](https://github.com/Gazua300/church-app-server)
 
 ## Stack
 
